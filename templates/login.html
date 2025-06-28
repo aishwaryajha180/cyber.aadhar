@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin Login - Cyber Terminal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      background-color: black;
+      color: #00ff00;
+      font-family: 'Courier New', Courier, monospace;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      flex-direction: column;
+    }
+    h1 {
+      margin-bottom: 30px;
+      animation: flicker 2s infinite;
+    }
+    @keyframes flicker {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.7; }
+    }
+    form {
+      background-color: #111;
+      border: 1px solid #00ff00;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 0 20px #00ff00;
+    }
+    input {
+      background-color: black;
+      color: #00ff00;
+      border: 1px solid #00ff00;
+      padding: 10px;
+      width: 250px;
+      margin-bottom: 15px;
+      font-size: 16px;
+    }
+    button {
+      background-color: black;
+      color: #00ff00;
+      border: 1px solid #00ff00;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #00ff00;
+      color: black;
+    }
+    .error {
+      color: red;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    .footer {
+      position: absolute;
+      bottom: 20px;
+      font-size: 12px;
+      opacity: 0.5;
+    }
+  </style>
+</head>
+<body>
+
+<h1>🛡️ Admin Cyber Login</h1>
+
+<form method="POST">
+  <input type="text" name="username" placeholder="Enter username" required autofocus><br>
+  <input type="password" name="password" id="pwd" placeholder="Enter password" required><br>
+  <button type="submit">Login</button>
+  {% if error %}
+    <div class="error">{{ error }}</div>
+  {% endif %}
+</form>
+
+<div class="footer">© Cyber Terminal v1.0</div>
+
+<script>
+  document.getElementById("pwd").addEventListener("dblclick", function () {
+    this.type = this.type === "password" ? "text" : "password";
+  });
+</script>
+
+</body>
+</html>
+

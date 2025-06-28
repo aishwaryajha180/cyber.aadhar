@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cyber Admin Dashboard</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: black;
+      color: #00ff00;
+      font-family: "Courier New", Courier, monospace;
+      overflow: hidden;
+    }
+
+    .terminal {
+      padding: 20px;
+      white-space: pre-wrap;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    .flicker {
+      animation: flicker 2s infinite;
+    }
+
+    @keyframes flicker {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.6; }
+    }
+
+    .btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #0f0;
+      color: #000;
+      border: none;
+      padding: 10px 15px;
+      font-weight: bold;
+      font-family: monospace;
+      border-radius: 4px;
+      cursor: pointer;
+      box-shadow: 0 0 10px #0f0;
+    }
+
+    .btn:hover {
+      background-color: #0c0;
+    }
+  </style>
+</head>
+<body>
+  <div class="terminal flicker" id="terminal">[+] Initializing cyber tools...\n</div>
+
+  <!-- Optional button to go to Aadhaar search -->
+  <button class="btn" onclick="location.href='/'">🔍 Go to Aadhaar Search</button>
+
+  <script>
+    const terminal = document.getElementById('terminal');
+    const lines = [
+      '[+] Accessing Aadhaar database...',
+      '[+] Loading face recognition module...',
+      '[+] Activating IP and device trace...',
+      '[+] Establishing GPS location lock...',
+      '[✓] Breach simulation completed.',
+      '[✓] Admin control panel initialized.',
+      '[✔] Access granted. Welcome, Cyber Admin.'
+    ];
+
+    let i = 0;
+    function typeNext() {
+      if (i < lines.length) {
+        terminal.textContent += lines[i] + '\n';
+        i++;
+        setTimeout(typeNext, 1000);
+      }
+    }
+
+    setTimeout(typeNext, 1500);
+  </script>
+</body>
+</html>

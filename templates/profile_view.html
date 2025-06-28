@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>{{ user.name }} - Profile</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <style>
+    body {
+      background: black;
+      color: #00ff00;
+      font-family: 'Courier New', monospace;
+      padding: 20px;
+    }
+    h2, h3 {
+      border-bottom: 1px solid #00ff00;
+      padding-bottom: 5px;
+    }
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    #map {
+      height: 300px;
+      margin-top: 20px;
+      border: 1px solid #00ff00;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<h2>👤 {{ user.name }} (Aadhaar: {{ user.aadhaar }})</h2>
+<ul>
+  <li>DOB: {{ user.dob }}</li>
+  <li>Gender: {{ user.gender }}</li>
+  <li>Phone: {{ user.phone }}</li>
+  <li>Location: {{ user.current_location }}</li>
+</ul>
+
+<h3>🎓 Education</h3>
+<ul>
+  {% for edu in user.education %}
+    <li>{{ edu.stage }} - {{ edu.year }} ({{ edu.school or edu.college }})</li>
+  {% endfor %}
+</ul>
+
+<h3>💼 Job History</h3>
+<ul>
+  {% for job in user.jobs %}
+    <li>{{ job.role }} at {{ job.company }} ({{ job.from }} - {{ job.to }})</li>
+  {% endfor %}
+</ul>
+
+<h3>📅 Timeline</h3>
+<ul>
+  {% for entry in timeline %}
+    <li>{{ entry.year }}: {{ entry.event }}</li>
+  {% endfor %}
+</ul>
+
+<h3>📍 Live Location</h3>
+<div id="map"></div>
+
+<!-- Map & Script -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="{{ url_for('static', filename='user_location.js') }}"></script>
+
+</body>
+</html>

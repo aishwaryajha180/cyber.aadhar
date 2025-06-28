@@ -1,0 +1,191 @@
+[
+  {
+    "aadhaar": "123456789012",
+    "name": "Aryan Singh",
+    "dob": "1995-06-15",
+    "gender": "Male",
+    "phone": "9876543210",
+    "current_location": "Delhi, India",
+    "education": [
+      {
+        "stage": "10th",
+        "year": "2010",
+        "school": "Delhi Public School",
+        "marks": "85%"
+      },
+      {
+        "stage": "12th",
+        "year": "2012",
+        "school": "Delhi Public School",
+        "marks": "90%"
+      },
+      {
+        "stage": "B.Tech",
+        "year": "2016",
+        "college": "IIT Delhi",
+        "cgpa": "8.2"
+      }
+    ],
+    "jobs": [
+      {
+        "role": "Software Engineer",
+        "company": "Infosys",
+        "from": "2016-07",
+        "to": "2019-12"
+      },
+      {
+        "role": "Senior Developer",
+        "company": "TCS",
+        "from": "2020-01",
+        "to": "2024-03"
+      }
+    ],
+    "awards": [
+      "Employee of the Year - 2018",
+      "Hackathon Winner - 2020"
+    ],
+    "facebook": "https://facebook.com/aryan.singh",
+    "instagram": "https://instagram.com/aryan.codes",
+    "twitter": "https://twitter.com/aryansingh"
+  },
+  {
+    "aadhaar": "101112131415",
+    "name": "Meera Verma",
+    "dob": "1998-05-20",
+    "gender": "Female",
+    "phone": "9811122233",
+    "education": [
+      {
+        "stage": "10th",
+        "board": "ICSE",
+        "year": 2013,
+        "school": "La Martiniere",
+        "marks": 87
+      },
+      {
+        "stage": "12th",
+        "year": 2015,
+        "school": "La Martiniere",
+        "marks": 90
+      },
+      {
+        "stage": "B.Sc",
+        "year": 2018,
+        "college": "DU",
+        "cgpa": 8.2
+      }
+    ],
+    "jobs": [
+      {
+        "company": "Wipro",
+        "role": "QA Analyst",
+        "from": "2019-01",
+        "to": "2022-03"
+      },
+      {
+        "company": "Accenture",
+        "role": "QA Lead",
+        "from": "2022-04",
+        "to": "Present"
+      }
+    ],
+    "location_history": {
+      "2013": "Lucknow",
+      "2018": "Delhi",
+      "2023": "Pune"
+    },
+    "awards": ["Women in Tech - 2021"],
+    "current_location": "Pune"
+  },
+  {
+    "aadhaar": "111122223333",
+    "name": "Arjun Patel",
+    "dob": "2000-11-02",
+    "gender": "Male",
+    "phone": "9900887766",
+    "education": [
+      {
+        "stage": "10th",
+        "board": "State Board",
+        "year": 2016,
+        "school": "Model High School",
+        "marks": 85
+      },
+      {
+        "stage": "12th",
+        "year": 2018,
+        "school": "Model High School",
+        "marks": 88
+      },
+      {
+        "stage": "BCA",
+        "year": 2021,
+        "college": "Amity University",
+        "cgpa": 7.9
+      }
+    ],
+    "jobs": [
+      {
+        "company": "Zoho",
+        "role": "Support Engineer",
+        "from": "2022-01",
+        "to": "Present"
+      }
+    ],
+    "location_history": {
+      "2016": "Ahmedabad",
+      "2021": "Chennai"
+    },
+    "awards": [],
+    "current_location": "Chennai"
+  },
+  {
+    "aadhaar": "444433332222",
+    "name": "Nisha Joshi",
+    "dob": "1997-02-18",
+    "gender": "Female",
+    "phone": "9876701234",
+    "education": [
+      {
+        "stage": "10th",
+        "board": "CBSE",
+        "year": 2012,
+        "school": "City Convent",
+        "marks": 92
+      },
+      {
+        "stage": "12th",
+        "year": 2014,
+        "school": "City Convent",
+        "marks": 95
+      },
+      {
+        "stage": "B.Com",
+        "year": 2017,
+        "college": "Symbiosis",
+        "cgpa": 8.1
+      }
+    ],
+    "jobs": [
+      {
+        "company": "ICICI Bank",
+        "role": "Finance Associate",
+        "from": "2018-02",
+        "to": "2020-11"
+      },
+      {
+        "company": "HDFC",
+        "role": "Branch Manager",
+        "from": "2021-01",
+        "to": "Present"
+      }
+    ],
+    "location_history": {
+      "2012": "Indore",
+      "2017": "Pune",
+      "2023": "Nagpur"
+    },
+    "awards": ["Top Banker - 2022"],
+    "current_location": "Nagpur"
+  }
+]
